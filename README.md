@@ -112,3 +112,12 @@ This repository is automatically updated monthly via GitHub Actions to include t
 *   **[2026-10-01]** [weathernext](https://github.com/google-deepmind/weathernext): None
 *   **[2026-10-01]** [science-skills](https://github.com/google-deepmind/science-skills): GDM Science Skills to speed up agentic scientific workflows with better grounding and higher token efficiency. Integrate insights from AlphaGenome, AFDB, UniProt and 30+ other databases and tools.
 *   **[2026-10-01]** [mathematics_dataset](https://github.com/google-deepmind/mathematics_dataset): This dataset code generates mathematical question and answer pairs, from a range of question types at roughly school-level difficulty.
+
+## Latest Updates (2026-11-01)
+
+### Recently Updated GitHub Repos
+*   **[2026-11-01]** [mujoco](https://github.com/google-deepmind/mujoco): Multi-Joint dynamics with Contact. A general purpose physics simulator.
+*   **[2026-11-01]** [representations4d](https://github.com/google-deepmind/representations4d): Foundation models for 4D spatial and temporal vision tasks.
+*   **[2026-11-01]** [alphafold3](https://github.com/google-deepmind/alphafold3): AlphaFold 3 inference pipeline.
+*   **[2026-11-01]** [gemma](https://github.com/google-deepmind/gemma): Gemma open-weight LLM library, from Google DeepMind
+*   **[2026-11-01]** [mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie): A collection of high-quality models for the MuJoCo physics engine, curated by Google DeepMind.
