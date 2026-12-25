@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dm-research-kit"
+version = "1.0.0"
+description = "Zero-dependency DeepMind Research quantitative toolkit for MCTS PUCT, Chinchilla scaling laws, and AlphaFold confidence analysis"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Niraj Bajpai"}]
+keywords = ["deepmind", "mcts", "alphazero", "chinchilla", "alphafold"]
+
+[project.scripts]
+dmkit-cli = "dm_research_kit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["dm_research_kit*"]
