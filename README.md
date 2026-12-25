@@ -1,5 +1,8 @@
 # DeepMind Research
 
+[![CI](https://github.com/nbajpai-code/deepMind/actions/workflows/ci.yml/badge.svg)](https://github.com/nbajpai-code/deepMind/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/nbajpai-code/deepMind)](https://github.com/nbajpai-code/deepMind/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+
 This repository serves as a comprehensive, curated reference for Google DeepMind's research, including key papers, open-source code, and talks by leadership.
 
 ## Directory
